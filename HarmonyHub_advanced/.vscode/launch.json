@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch HarmonyHubApp",
+      "request": "launch",
+      "mainClass": "com.harmonyhub.app.HarmonyHubApp",
+      "projectName": "harmonyhub"
+    }
+  ]
+}
